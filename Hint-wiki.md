@@ -1,1 +1,0 @@
-[Changelog](https://github.com/chinchang/hint.css/wiki/Changelog)
