@@ -1,5 +1,11 @@
 # Changelog
 
+###v1.2.0 (March 4th 2013)
+- `hint` class no more required on element. (Thanks [nathggns](https://github.com/nathggns))
+- [ **dev** ] Variables are now initialized with `!default` making them easy to override. (Thanks [MoOx](https://github.com/MoOx)) 
+- [ **dev** ] Add some more points to [contributing guidelines](https://github.com/chinchang/hint.css/blob/master/CONTRIBUTING.md).
+- Typo fixes in links and descriptions.
+
 ###v1.1.1 (February 24th 2013)
 - Slide 'n' Fadein transition now works on IE10 also. (Thanks [nDmitry](https://github.com/nDmitry))
 - Add contributing guidelines. [Read here](https://github.com/chinchang/hint.css/blob/master/CONTRIBUTING.md). 
