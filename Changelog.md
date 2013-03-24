@@ -1,5 +1,9 @@
 # Changelog
 
+###v1.2.1 (March 24th 2013)
+- Fixes for basic support for IE & Opera. (Thanks [thejameskyle](https://github.com/thejameskyle))
+- We now have a **Who's using it** section :)
+
 ###v1.2.0 (March 4th 2013)
 - `hint` class no more required on element. (Thanks [nathggns](https://github.com/nathggns))
 - [ **dev** ] Variables are now initialized with `!default` making them easy to override. (Thanks [MoOx](https://github.com/MoOx)) 
