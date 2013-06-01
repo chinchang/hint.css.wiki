@@ -1,5 +1,8 @@
 # Changelog
 
+###v1.2.2 (June 1st 2013)
+- Fix for tooltips not working on Chrome 27
+
 ###v1.2.1 (March 24th 2013)
 - Fixes for basic support for IE & Opera. (Thanks [thejameskyle](https://github.com/thejameskyle))
 - We now have a **Who's using it** section :)
