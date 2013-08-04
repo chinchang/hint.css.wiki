@@ -5,7 +5,7 @@
 - Show tooltips on focus state also.
 - Add documentation on ways to get **hint.css** into your project.
 - Update user list.
-- [ **dev** ] Update to grunt 0.4.1.
+- [ **dev** ] Update to grunt 0.4.1. (Thanks [paazmaya](https://github.com/paazmaya))
 - [ **dev** ] Move `z-index` as separate variable.
 - [ **dev** ] Fix issues with parenthesis in latest SASS version. (Thanks [MoOx](https://github.com/MoOx))
 
