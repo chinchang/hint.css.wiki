@@ -1,5 +1,14 @@
 # Changelog
 
+###v1.3.0 (August 5th 2013)
+- Add new bounce transition effect using `hint--bounce`.
+- Show tooltips on focus state also.
+- Add documentation on ways to get **hint.css** into your project.
+- Update user list.
+- [ **dev** ] Update to grunt 0.4.1.
+- [ **dev** ] Move `z-index` as separate variable.
+- [ **dev** ] Fix issues with parenthesis in latest SASS version. (Thanks [MoOx](https://github.com/MoOx))
+
 ###v1.2.2 (June 1st 2013)
 - Fix for tooltips not working on Chrome 27
 
