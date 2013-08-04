@@ -8,6 +8,7 @@
 - [ **dev** ] Update to grunt 0.4.1. (Thanks [paazmaya](https://github.com/paazmaya))
 - [ **dev** ] Move `z-index` as separate variable.
 - [ **dev** ] Fix issues with parenthesis in latest SASS version. (Thanks [MoOx](https://github.com/MoOx))
+- [ **dev** ] Replace `grunt-sass` with `grunt-contrib-sass`.
 
 ###v1.2.2 (June 1st 2013)
 - Fix for tooltips not working on Chrome 27
