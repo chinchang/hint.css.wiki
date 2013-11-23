@@ -6,7 +6,7 @@
 - [ **dev** ] Include `src` folder in bower package. #45 (Thanks [nixme](https://github.com/nixme))
 - [ **dev** ] Add component.json for component package manager. #33 (Thanks [jstarry](https://github.com/jstarry))
 - [ **dev** ] Fixed Grunt watch task.
-- [ **dev** ] Fixed project link. #44r
+- [ **dev** ] Fixed project link. #44
 
 ###v1.3.0 (August 5th 2013)
 - Add new bounce transition effect using `hint--bounce`.
