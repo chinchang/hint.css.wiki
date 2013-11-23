@@ -1,5 +1,13 @@
 # Changelog
 
+###v1.3.1 (November 23th 2013)
+- [ **dev** ] Make class name prefix as separate variable. Dont like `hint--`, change it! #58 (Thanks [katgironpe](https://github.com/katgironpe))
+- [ **dev** ] Move font size, line height and paddings as separate variables. Make your own variations.
+- [ **dev** ] Include `src` folder in bower package. #45 (Thanks [nixme](https://github.com/nixme))
+- [ **dev** ] Add component.json for component package manager. #33 (Thanks [jstarry](https://github.com/jstarry))
+- [ **dev** ] Fixed Grunt watch task.
+- [ **dev** ] Fixed project link. #44r
+
 ###v1.3.0 (August 5th 2013)
 - Add new bounce transition effect using `hint--bounce`.
 - Show tooltips on focus state also.
