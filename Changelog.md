@@ -1,5 +1,11 @@
 # Changelog
 
+###[v1.3.2](https://github.com/chinchang/hint.css/releases/tag/v1.3.2) (May 18th 2014)
+- Add new modifier class for disabling animations: `hint--no-animate`. 757e50ed48e37cadfde1533256f8b147d6d9facc
+- Tooltips now show after some delay to avoid flickers while moving mouse quickly over them. f7d3eb4f6547d08a77cdc6b2cd31c41b3544a15b
+- [ **dev** ] Minor code refactor.
+- Update user list. Add tradus.com :)
+
 ###v1.3.1 (November 23th 2013)
 - [ **dev** ] Make class name prefix as separate variable. Dont like `hint--`, change it! #58 (Thanks [katgironpe](https://github.com/katgironpe))
 - [ **dev** ] Move font size, line height and paddings as separate variables. Make your own variations.
