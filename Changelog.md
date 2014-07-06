@@ -1,7 +1,7 @@
 # Changelog
 
 ###[v1.3.3](https://github.com/chinchang/hint.css/releases/tag/v1.3.3) (July 6th 2014)
-- Generate a new build with only functional bits and no visual/theme enhancements. Use `hint.base.css` if you want to handle theming on your side.
+- Generate a new build with only functional bits and no visual/theme enhancements. Use `hint.base.css` if you want to handle theming on your side. Modifiers available in base build: position (`hint--top`, `hint--left` etc), always showing tooltip (`hint--always`). 
 - Update user list. Add inkpen.in again :)
 - [ **dev** ] Separate out theme/visual styles into a separate file called `_hint-theme.scss`. ([0f91eaa5](https://github.com/chinchang/hint.css/commit/0f91eaa59ffa9cdfb2fef7762d5491a1f8b74ecf))
 
