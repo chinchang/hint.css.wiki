@@ -1,5 +1,11 @@
 # Changelog
 
+###[v1.3.6](https://github.com/chinchang/hint.css/releases/tag/v1.3.6) (Oct 31st 2015)
+- Tooltips don't show now when `data-hint` attribute is blank. Thanks [@s12chung](https://github.com/s12chung).
+
+###[v1.3.5](https://github.com/chinchang/hint.css/releases/tag/v1.3.5) (Jun 16th 2015)
+- Documentation changes only.
+
 ###[v1.3.4](https://github.com/chinchang/hint.css/releases/tag/v1.3.4) (Feb 28th 2015)
 - Add the missing shadows back to `hint.css`. If your using `hint.css` file from version 1.3.3, you should upgrade to 1.3.4 to get nice shadows in your tooltips.
 
