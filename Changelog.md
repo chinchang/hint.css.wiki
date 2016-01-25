@@ -1,5 +1,10 @@
 # Changelog
 
+###[v2.0.0](https://github.com/chinchang/hint.css/releases/tag/v2.0.0) (Jan 25st 2016)
+- More positioning classes. You can now position your tooltips using `hint--top`, `hint--top-left`, `hint--top-right`, `hint--bottom`, `hint--bottom-left`, `hint--bottom-right`, `hint--left`, `hint--right`. #94
+- Fixes bug of tooltips showing on clicked buttons #63
+- [dev] Better build system.
+
 ###[v1.3.6](https://github.com/chinchang/hint.css/releases/tag/v1.3.6) (Oct 31st 2015)
 - Tooltips don't show now when `data-hint` attribute is blank. Thanks [@s12chung](https://github.com/s12chung).
 
