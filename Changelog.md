@@ -1,5 +1,11 @@
 # Changelog
 
+###[v2.1.0](https://github.com/chinchang/hint.css/releases/tag/v2.1.0) (Feb 15th 2016)
+- Font family now explicitly set on tooltips and is configurable as sass variable Thanks [@s12chung](https://github.com/s12chung).
+- All SASS variables are prefixed with `hint` to avoid name conflicts with your projects. [#117](https://github.com/chinchang/hint.css/pull/117)
+- Add missing `!default` on remaining variables. [#119](https://github.com/chinchang/hint.css/pull/119)
+- Hint.css is now compatible with CSS import tools like `npm-css` etx. Thanks [#103](https://github.com/chinchang/hint.css/pull/103)
+
 ###[v2.0.0](https://github.com/chinchang/hint.css/releases/tag/v2.0.0) (Jan 25st 2016)
 - More positioning classes. You can now position your tooltips using `hint--top`, `hint--top-left`, `hint--top-right`, `hint--bottom`, `hint--bottom-left`, `hint--bottom-right`, `hint--left`, `hint--right`. #94
 - Fixes bug of tooltips showing on clicked buttons #63
