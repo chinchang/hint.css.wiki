@@ -1,5 +1,9 @@
 # Changelog
 
+###[v2.2.0](https://github.com/chinchang/hint.css/releases/tag/v2.2.0) (Mar 8th 2016)
+- Hint.css now supports 3 size variations - small, medium, large using classes `hint--small`, `hint--medium`, `hint--large`.
+- [dev] The projects includes a *editorconfig* now.
+
 ###[v2.1.0](https://github.com/chinchang/hint.css/releases/tag/v2.1.0) (Feb 15th 2016)
 - Font family now explicitly set on tooltips and is configurable as sass variable Thanks [@mattconvente](https://github.com/mattconvente).
 - All SASS variables are prefixed with `hint` to avoid name conflicts with your projects. [#117](https://github.com/chinchang/hint.css/pull/117)
