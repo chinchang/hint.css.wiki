@@ -1,5 +1,9 @@
 # Changelog
 
+###[v2.2.1](https://github.com/chinchang/hint.css/releases/tag/v2.2.1) (Mar 26th 2016)
+- Fix the tooltip arrow alignment. The arrow now shows exactly middle aligned with the content. [#135](https://github.com/chinchang/hint.css/issues/135)
+- Fix the 1px white space between tooltip body and arrow during animation.
+
 ###[v2.2.0](https://github.com/chinchang/hint.css/releases/tag/v2.2.0) (Mar 8th 2016)
 - Hint.css now supports 3 size variations - small, medium, large using classes `hint--small`, `hint--medium`, `hint--large`.
 - [dev] The projects includes a *editorconfig* now.
