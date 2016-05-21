@@ -1,5 +1,8 @@
 # Changelog
 
+###[v2.3.0](https://github.com/chinchang/hint.css/releases/tag/v2.3.0) (May 21st 2016)
+- Support Accessibility with `aria-label` attributes (Still supports `data-hint` attribute). Fixes [#81](https://github.com/chinchang/hint.css/issues/81). PR [#137](https://github.com/chinchang/hint.css/pull/137). Thanks [jdan](https://github.com/jdan) & [tfoxy](https://github.com/tfoxy).
+
 ###[v2.2.1](https://github.com/chinchang/hint.css/releases/tag/v2.2.1) (Mar 26th 2016)
 - Fix the tooltip arrow alignment. The arrow now shows exactly middle aligned with the content. [#135](https://github.com/chinchang/hint.css/issues/135)
 - Fix the 1px white space between tooltip body and arrow during animation.
@@ -12,7 +15,7 @@
 - Font family now explicitly set on tooltips and is configurable as sass variable Thanks [@mattconvente](https://github.com/mattconvente).
 - All SASS variables are prefixed with `hint` to avoid name conflicts with your projects. [#117](https://github.com/chinchang/hint.css/pull/117)
 - Add missing `!default` on remaining variables. [#119](https://github.com/chinchang/hint.css/pull/119)
-- Hint.css is now compatible with CSS import tools like `npm-css` etx. Thanks [#103](https://github.com/chinchang/hint.css/pull/103)
+- Hint.css is now compatible with CSS import tools like `npm-css` etx. [#103](https://github.com/chinchang/hint.css/pull/103)
 - The project is now on [Gitter](https://gitter.im/chinchang/hint.css). Come say hi! :)
 
 ###[v2.0.0](https://github.com/chinchang/hint.css/releases/tag/v2.0.0) (Jan 25st 2016)
