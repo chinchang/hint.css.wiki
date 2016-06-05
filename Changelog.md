@@ -1,5 +1,8 @@
 # Changelog
 
+###[v2.3.1](https://github.com/chinchang/hint.css/releases/tag/v2.3.1) (June 5th 2016)
+- Minor bugfix of tooltips moving (just moving, not showing) on focus.
+
 ###[v2.3.0](https://github.com/chinchang/hint.css/releases/tag/v2.3.0) (May 21st 2016)
 - Support Accessibility with `aria-label` attributes (Still supports `data-hint` attribute). Fixes [#81](https://github.com/chinchang/hint.css/issues/81). PR [#137](https://github.com/chinchang/hint.css/pull/137). Thanks [jdan](https://github.com/jdan) & [tfoxy](https://github.com/tfoxy).
 
