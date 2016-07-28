@@ -1,5 +1,9 @@
 # Changelog
 
+
+###[v2.3.2](https://github.com/chinchang/hint.css/releases/tag/v2.3.2) (July 28th 2016)
+- Prevent long words from overflowing out of tooltip in case of sized tooltips. PR [147](https://github.com/chinchang/hint.css/pull/147). Thanks [@shadowhand](https://github.com/shadowhand)
+
 ###[v2.3.1](https://github.com/chinchang/hint.css/releases/tag/v2.3.1) (June 5th 2016)
 - Minor bugfix of tooltips moving (just moving, not showing) on focus.
 
