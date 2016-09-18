@@ -1,5 +1,7 @@
 # Changelog
 
+###[v2.4.0](https://github.com/chinchang/hint.css/releases/tag/v2.4.0) (Sept 17th 2016)
+- [Commercial license](https://github.com/chinchang/hint.css/blob/master/LICENSE.md) added for using in commercial applications. Still free for personal apps.
 
 ###[v2.3.2](https://github.com/chinchang/hint.css/releases/tag/v2.3.2) (July 28th 2016)
 - Prevent long words from overflowing out of tooltip in case of sized tooltips. PR [147](https://github.com/chinchang/hint.css/pull/147). Thanks [@shadowhand](https://github.com/shadowhand)
