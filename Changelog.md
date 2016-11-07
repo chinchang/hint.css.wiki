@@ -1,5 +1,8 @@
 # Changelog
 
+###[v2.4.1](https://github.com/chinchang/hint.css/releases/tag/v2.4.1) (Nov 8th 2016)
+- Add `main` key in package.json to make it work with webpack and other loaders. [#157](https://github.com/chinchang/hint.css/pull/157). Thanks [@th3fallen](https://github.com/th3fallen)
+
 ###[v2.4.0](https://github.com/chinchang/hint.css/releases/tag/v2.4.0) (Sept 17th 2016)
 - [Commercial license](https://github.com/chinchang/hint.css/blob/master/LICENSE.md) added for using in commercial applications. Still free for personal apps.
 
