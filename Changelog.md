@@ -1,5 +1,9 @@
 # Changelog
 
+###[v2.5.0](https://github.com/chinchang/hint.css/releases/tag/v2.5.0) (Apr 23rd 2017)
+- Make transition duration a configurable variable. [#163](https://github.com/chinchang/hint.css/pull/163). Thanks [@crabbly](https://github.com/crabbly)
+- Fix license in source files [#161](https://github.com/chinchang/hint.css/issues/161)
+
 ###[v2.4.1](https://github.com/chinchang/hint.css/releases/tag/v2.4.1) (Nov 8th 2016)
 - Add `main` key in package.json to make it work with webpack and other loaders. [#157](https://github.com/chinchang/hint.css/pull/157). Thanks [@th3fallen](https://github.com/th3fallen)
 
