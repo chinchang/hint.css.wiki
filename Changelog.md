@@ -1,5 +1,8 @@
 # Changelog
 
+### [v2.5.1](https://github.com/chinchang/hint.css/releases/tag/v2.5.1) (Nov 17th 2018)
+- [dev] Fix `top-level & selector`. No change in dist files. error. #170 #145
+
 ### [v2.5.0](https://github.com/chinchang/hint.css/releases/tag/v2.5.0) (Apr 23rd 2017)
 - Make transition duration a configurable variable. [#163](https://github.com/chinchang/hint.css/pull/163). Thanks [@crabbly](https://github.com/crabbly)
 - Fix license in source files [#161](https://github.com/chinchang/hint.css/issues/161)
