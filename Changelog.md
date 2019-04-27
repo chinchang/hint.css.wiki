@@ -1,5 +1,8 @@
 # Changelog
 
+### [v2.6.0](https://github.com/chinchang/hint.css/releases/tag/v2.6.0) (Apr 27th 2019)
+- New class added to remove shadows. #171 #162
+
 ### [v2.5.1](https://github.com/chinchang/hint.css/releases/tag/v2.5.1) (Nov 17th 2018)
 - [dev] Fix `top-level & selector`. No change in dist files. error. #170 #145
 
