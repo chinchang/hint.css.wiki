@@ -1,5 +1,15 @@
 # Changelog
 
+### [v3.0.0](https://github.com/chinchang/hint.css/releases/tag/v3.0.0) (Nov 29th 2023)
+- New class added for `fit` size - `hint--git`. This makes tooltip same size as the element. #171 #162
+- `hint--bounce` gives a more natural bounce now.
+- [dev] Switched from `node-sass` to `sass` package. 
+
+#### Breaking changes ⚠️
+- Tooltip text now renders in 1rem font size. Earlier 12px was bad for accessibility.
+- Tooltips with `hint--rounded` have rounded arrows too along with rounded body.
+
+
 ### [v2.6.0](https://github.com/chinchang/hint.css/releases/tag/v2.6.0) (Apr 27th 2019)
 - New class added to remove shadows. #171 #162
 
