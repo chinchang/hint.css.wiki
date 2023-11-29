@@ -1,7 +1,7 @@
 # Changelog
 
 ### [v3.0.0](https://github.com/chinchang/hint.css/releases/tag/v3.0.0) (Nov 29th 2023)
-- New class added for `fit` size - `hint--git`. This makes tooltip same size as the element. #171 #162
+- New class added for `fit` size - `hint--git`. This makes tooltip same size as the element. #198 by @aurium
 - `hint--bounce` gives a more natural bounce now.
 - [dev] Switched from `node-sass` to `sass` package. 
 
